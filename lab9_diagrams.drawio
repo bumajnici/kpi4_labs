@@ -1,0 +1,638 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.2 Chrome/134.0.6998.178 Electron/35.1.2 Safari/537.36" version="26.2.2" pages="4">
+  <diagram id="d0" name="Рис. 1 – Послідовність: головне вікно (US 2) та пошук (US 8)">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" value="Адміністратор" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#7c3aed;fillColor=#ede9fe;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="95" y="15" width="30" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="Головне вікно&lt;br&gt;(Main Window)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="410" y="40" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="Валідатор&lt;br&gt;фільтра" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="750" y="40" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="Система&lt;br&gt;(сховище звітів)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="40" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="Успішний вхід (ЮС1.1)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="150" as="sourcePoint" />
+            <mxPoint x="480" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c7" value="Запит усіх звітів" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="205" as="sourcePoint" />
+            <mxPoint x="1100" y="205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c8" value="Список звітів" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1100" y="260" as="sourcePoint" />
+            <mxPoint x="480" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c9" value="Data Grid, All Reports, Shown Reports, Current User (US 2)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="315" as="sourcePoint" />
+            <mxPoint x="110" y="315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c10" value="Відкрити вкладку «Знайти звіт» (Find Report)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="370" as="sourcePoint" />
+            <mxPoint x="480" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c11" value="Режим «Без фільтра» (Simple mode)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="425" as="sourcePoint" />
+            <mxPoint x="110" y="425" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c12" value="[Режим «Без фільтра»]" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="95" y="468" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="Кнопка «Знайти звіт» (Find Report)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="518" as="sourcePoint" />
+            <mxPoint x="480" y="518" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c14" value="Отримати всі звіти" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="573" as="sourcePoint" />
+            <mxPoint x="1100" y="573" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c15" value="Усі звіти" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1100" y="628" as="sourcePoint" />
+            <mxPoint x="480" y="628" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c16" value="Усі звіти в Data Grid" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="683" as="sourcePoint" />
+            <mxPoint x="110" y="683" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c17" value="" style="html=1;endArrow=none;dashed=1;dashPattern=1 3;strokeColor=#7c3aed;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="743" as="sourcePoint" />
+            <mxPoint x="1180" y="743" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c18" value="[Режим «З фільтром»]" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="95" y="746" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" value="Перемикач «З фільтром» (With filter)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="791" as="sourcePoint" />
+            <mxPoint x="480" y="791" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c20" value="Чек бокси стають активними" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="846" as="sourcePoint" />
+            <mxPoint x="110" y="846" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c21" value="Встановити чек бокси та обрати значення" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="901" as="sourcePoint" />
+            <mxPoint x="480" y="901" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c22" value="Кнопка «Знайти звіт» (Find Report)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="956" as="sourcePoint" />
+            <mxPoint x="480" y="956" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c23" value="Перевірити критерії (послідовно по контролах)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="1011" as="sourcePoint" />
+            <mxPoint x="820" y="1011" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c24" value="[Жоден чек бокс не встановлено]" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="125" y="1054" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" value="Помилка" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="820" y="1104" as="sourcePoint" />
+            <mxPoint x="480" y="1104" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c26" value="The filter criteria is not defined" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="1159" as="sourcePoint" />
+            <mxPoint x="110" y="1159" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c27" value="" style="html=1;endArrow=none;dashed=1;dashPattern=1 3;strokeColor=#7c3aed;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="1219" as="sourcePoint" />
+            <mxPoint x="1150" y="1219" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c28" value="[Для чек бокса не обрано значення]" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="125" y="1222" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" value="Помилка" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="820" y="1267" as="sourcePoint" />
+            <mxPoint x="480" y="1267" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c30" value="«Поле» is not defined (напр. Severity is not defined)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="1322" as="sourcePoint" />
+            <mxPoint x="110" y="1322" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c31" value="" style="html=1;endArrow=none;dashed=1;dashPattern=1 3;strokeColor=#7c3aed;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="1382" as="sourcePoint" />
+            <mxPoint x="1150" y="1382" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c32" value="[Критерії визначено коректно]" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="125" y="1385" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" value="OK" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="820" y="1430" as="sourcePoint" />
+            <mxPoint x="480" y="1430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c34" value="Пошук за критеріями (логічне «і»)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="1485" as="sourcePoint" />
+            <mxPoint x="1100" y="1485" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c35" value="Результат пошуку" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1100" y="1540" as="sourcePoint" />
+            <mxPoint x="480" y="1540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c36" value="[Звіти знайдено]" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="155" y="1583" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="c37" value="Відповідні звіти в Data Grid" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="1633" as="sourcePoint" />
+            <mxPoint x="110" y="1633" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c38" value="" style="html=1;endArrow=none;dashed=1;dashPattern=1 3;strokeColor=#7c3aed;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="1693" as="sourcePoint" />
+            <mxPoint x="1120" y="1693" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c39" value="[Звітів не знайдено]" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="155" y="1696" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="c40" value="No Reports were found to match your search" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="1741" as="sourcePoint" />
+            <mxPoint x="110" y="1741" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c41" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;width=45;height=22;fillColor=none;strokeColor=#7c3aed;fontSize=11;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="100" y="1580" width="1020" height="221" as="geometry" />
+        </mxCell>
+        <mxCell id="c42" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;width=45;height=22;fillColor=none;strokeColor=#7c3aed;fontSize=11;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="70" y="1051" width="1080" height="770" as="geometry" />
+        </mxCell>
+        <mxCell id="c43" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;width=45;height=22;fillColor=none;strokeColor=#7c3aed;fontSize=11;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="40" y="465" width="1140" height="1376" as="geometry" />
+        </mxCell>
+        <mxCell id="c44" value="" style="html=1;endArrow=none;dashed=1;strokeColor=#7c3aed;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="112" as="sourcePoint" />
+            <mxPoint x="110" y="1856" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c45" value="Адміністратор" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#7c3aed;fillColor=#ede9fe;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="95" y="1856" width="30" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="c46" value="" style="html=1;endArrow=none;dashed=1;strokeColor=#7c3aed;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="105" as="sourcePoint" />
+            <mxPoint x="480" y="1856" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c47" value="Головне вікно&lt;br&gt;(Main Window)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="410" y="1856" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c48" value="" style="html=1;endArrow=none;dashed=1;strokeColor=#7c3aed;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="820" y="105" as="sourcePoint" />
+            <mxPoint x="820" y="1856" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c49" value="Валідатор&lt;br&gt;фільтра" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="750" y="1856" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c50" value="" style="html=1;endArrow=none;dashed=1;strokeColor=#7c3aed;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1100" y="105" as="sourcePoint" />
+            <mxPoint x="1100" y="1856" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c51" value="Система&lt;br&gt;(сховище звітів)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="1856" width="140" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="d1" name="Рис. 2 – Послідовність: експорт звітів (US 9)">
+    <mxGraphModel dx="1428" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" value="Адміністратор" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#7c3aed;fillColor=#ede9fe;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="95" y="15" width="30" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="Головне вікно&lt;br&gt;(Main Window)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="410" y="40" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="Генератор&lt;br&gt;.csv файлу" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="750" y="40" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="Файлова система&lt;br&gt;C:\Reports_Export" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="1030" y="40" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="[Перший варіант]" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="95" y="138" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="Кнопка «Експорт звіту» на вкладці Export Report" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="188" as="sourcePoint" />
+            <mxPoint x="480" y="188" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c8" value="" style="html=1;endArrow=none;dashed=1;dashPattern=1 3;strokeColor=#7c3aed;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="248" as="sourcePoint" />
+            <mxPoint x="1180" y="248" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c9" value="[Другий варіант]" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="95" y="251" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="ACTIONS → «Експортувати звіт» (Export Report)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="296" as="sourcePoint" />
+            <mxPoint x="480" y="296" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c11" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;width=45;height=22;fillColor=none;strokeColor=#7c3aed;fontSize=11;align=left;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="40" y="135" width="1140" height="221" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="Експортувати дані з Data Grid" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="371" as="sourcePoint" />
+            <mxPoint x="820" y="371" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c13" value="[У Data Grid немає звітів]" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="95" y="414" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="Дані відсутні" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="820" y="464" as="sourcePoint" />
+            <mxPoint x="480" y="464" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c15" value="There are no reports for exporting" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="519" as="sourcePoint" />
+            <mxPoint x="110" y="519" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c16" value="" style="html=1;endArrow=none;dashed=1;dashPattern=1 3;strokeColor=#7c3aed;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="579" as="sourcePoint" />
+            <mxPoint x="1180" y="579" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c17" value="[У Data Grid є звіти]" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="95" y="582" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="" style="html=1;endArrow=block;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="820" y="627" as="sourcePoint" />
+            <mxPoint x="820" y="657" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="875" y="627" />
+              <mxPoint x="875" y="657" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c19" value="Сформувати ім&#39;я ReportsInfo_dd.MM.yyyy_HH.mm.ss" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="490" y="619" width="320" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" value="Записати .csv файл" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="820" y="697" as="sourcePoint" />
+            <mxPoint x="1100" y="697" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c21" value="Файл збережено" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1100" y="752" as="sourcePoint" />
+            <mxPoint x="820" y="752" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c22" value="[Відображається один звіт]" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="125" y="795" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" value="Report has been exported successfully&lt;br&gt;Directory path: C:\Reports_Export" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="845" as="sourcePoint" />
+            <mxPoint x="110" y="845" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c24" value="" style="html=1;endArrow=none;dashed=1;dashPattern=1 3;strokeColor=#7c3aed;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="920" as="sourcePoint" />
+            <mxPoint x="1150" y="920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c25" value="[Відображається більше одного звіту]" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="125" y="923" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" value="Reports have been exported successfully&lt;br&gt;Directory path: C:\Reports_Export" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;fontSize=11;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="968" as="sourcePoint" />
+            <mxPoint x="110" y="968" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c27" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;width=45;height=22;fillColor=none;strokeColor=#7c3aed;fontSize=11;align=left;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="70" y="792" width="1080" height="251" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;width=45;height=22;fillColor=none;strokeColor=#7c3aed;fontSize=11;align=left;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="40" y="411" width="1140" height="652" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" value="Роздільник .csv та помилки запису&lt;br&gt;у ТЗ не визначено" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fef9c3;strokeColor=#ca8a04;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="740" y="1078" width="400" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" value="" style="html=1;endArrow=none;dashed=1;strokeColor=#7c3aed;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="112" as="sourcePoint" />
+            <mxPoint x="110" y="1158" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c31" value="Адміністратор" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#7c3aed;fillColor=#ede9fe;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="95" y="1158" width="30" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" value="" style="html=1;endArrow=none;dashed=1;strokeColor=#7c3aed;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="105" as="sourcePoint" />
+            <mxPoint x="480" y="1158" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c33" value="Головне вікно&lt;br&gt;(Main Window)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="410" y="1158" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c34" value="" style="html=1;endArrow=none;dashed=1;strokeColor=#7c3aed;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="820" y="105" as="sourcePoint" />
+            <mxPoint x="820" y="1158" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c35" value="Генератор&lt;br&gt;.csv файлу" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="750" y="1158" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" value="" style="html=1;endArrow=none;dashed=1;strokeColor=#7c3aed;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1100" y="105" as="sourcePoint" />
+            <mxPoint x="1100" y="1158" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c37" value="Файлова система&lt;br&gt;C:\Reports_Export" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="1030" y="1158" width="140" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="d2" name="Рис. 3 – Діяльність: пошук звітів (US 8)">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="S" value="Початок" style="rounded=1;arcSize=50;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ede9fe;strokeColor=#7c3aed;" vertex="1" parent="1">
+          <mxGeometry x="290" y="20" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="A1" value="Адміністратор відкриває вкладку&lt;br&gt;«Знайти звіт» (Find Report)" style="rounded=0;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dbeafe;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="210" y="97" width="280" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="D0" value="Який режим обрано?" style="rhombus;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="240" y="195" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="A2" value="Адміністратор натискає&lt;br&gt;«Знайти звіт»" style="rounded=0;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dbeafe;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="5" y="342" width="210" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="R1" value="Система відображає всі звіти в Data Grid" style="rounded=0;html=1;whiteSpace=wrap;fontSize=12;fillColor=#f1f5f9;strokeColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="5" y="440" width="210" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="E1" value="Кінець" style="rounded=1;arcSize=50;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ede9fe;strokeColor=#7c3aed;" vertex="1" parent="1">
+          <mxGeometry x="60" y="550" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="B1" value="Система активує чек бокси" style="rounded=0;html=1;whiteSpace=wrap;fontSize=12;fillColor=#f1f5f9;strokeColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="505" y="345" width="230" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="B2" value="Адміністратор встановлює чек бокси та обирає значення у списках" style="rounded=0;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dbeafe;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="485" y="433" width="270" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="B3" value="Адміністратор натискає «Знайти звіт»" style="rounded=0;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dbeafe;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="505" y="540" width="230" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="D1" value="Встановлено хоча б один чек бокс?" style="rhombus;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="490" y="635" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="D2" value="Для кожного встановленого чек бокса обрано значення?" style="rhombus;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="475" y="775" width="290" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="B4" value="Система виконує пошук за критеріями (логічне «і»)" style="rounded=0;html=1;whiteSpace=wrap;fontSize=12;fillColor=#f1f5f9;strokeColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="485" y="952" width="270" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="D3" value="Звіти знайдено?" style="rhombus;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="510" y="1040" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="M1" value="The filter criteria is not defined" style="shape=parallelogram;perimeter=parallelogramPerimeter;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fef9c3;strokeColor=#ca8a04;" vertex="1" parent="1">
+          <mxGeometry x="825" y="657" width="250" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="M2" value="«Поле» is not defined&lt;br&gt;напр. Severity is not defined" style="shape=parallelogram;perimeter=parallelogramPerimeter;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fef9c3;strokeColor=#ca8a04;" vertex="1" parent="1">
+          <mxGeometry x="825" y="803" width="250" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="R2" value="Система відображає відповідні звіти в Data Grid" style="rounded=0;html=1;whiteSpace=wrap;fontSize=12;fillColor=#f1f5f9;strokeColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="355" y="1180" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="E2" value="Кінець" style="rounded=1;arcSize=50;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ede9fe;strokeColor=#7c3aed;" vertex="1" parent="1">
+          <mxGeometry x="420" y="1280" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="M3" value="No Reports were found to match your search" style="shape=parallelogram;perimeter=parallelogramPerimeter;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fef9c3;strokeColor=#ca8a04;" vertex="1" parent="1">
+          <mxGeometry x="675" y="1180" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="E3" value="Кінець" style="rounded=1;arcSize=50;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ede9fe;strokeColor=#7c3aed;" vertex="1" parent="1">
+          <mxGeometry x="740" y="1280" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="S" target="A1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="A1" target="D0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="«Без фільтра»&lt;br&gt;Simple mode" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="D0" target="A2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="A2" target="R1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="R1" target="E1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="«З фільтром»&lt;br&gt;Filter mode" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="D0" target="B1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="B1" target="B2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="B2" target="B3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="B3" target="D1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="Ні" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="D1" target="M1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="Так" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="D1" target="D2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="Ні" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="D2" target="M2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="Так" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="D2" target="B4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="B4" target="D3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" value="Так" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="D3" target="R2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="R2" target="E2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="Ні" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="D3" target="M3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="M3" target="E3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" value="виправити критерії" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;entryX=1;entryY=0.5;" edge="1" parent="1" source="M1" target="B2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="950" y="465" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="M2" target="B2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1110" y="835" />
+              <mxPoint x="1110" y="465" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="d3" name="Рис. 4 – Діяльність: експорт звітів (US 9)">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="S" value="Початок" style="rounded=1;arcSize=50;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ede9fe;strokeColor=#7c3aed;" vertex="1" parent="1">
+          <mxGeometry x="260" y="20" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="A1" value="Адміністратор натискає «Експорт звіту» на вкладці Export Report або ACTIONS → «Експортувати звіт»" style="rounded=0;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dbeafe;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="140" y="95" width="360" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="D1" value="Чи є звіти в Data Grid?" style="rhombus;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="200" y="225" width="240" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="M0" value="There are no reports for exporting" style="shape=parallelogram;perimeter=parallelogramPerimeter;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fef9c3;strokeColor=#ca8a04;" vertex="1" parent="1">
+          <mxGeometry x="-25" y="372" width="230" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="E0" value="Кінець" style="rounded=1;arcSize=50;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ede9fe;strokeColor=#7c3aed;" vertex="1" parent="1">
+          <mxGeometry x="40" y="470" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="B1" value="Система формує ім&#39;я файлу&lt;br&gt;ReportsInfo_dd.MM.yyyy_HH.mm.ss" style="rounded=0;html=1;whiteSpace=wrap;fontSize=12;fillColor=#f1f5f9;strokeColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="360" y="372" width="320" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="B2" value="Система зберігає дані з Data Grid у .csv файл у каталог C:\Reports_Export" style="rounded=0;html=1;whiteSpace=wrap;fontSize=12;fillColor=#f1f5f9;strokeColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="350" y="460" width="340" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="D2" value="Відображається лише один звіт?" style="rhombus;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="390" y="580" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="M1" value="Report has been exported successfully&lt;br&gt;Directory path: C:\Reports_Export" style="shape=parallelogram;perimeter=parallelogramPerimeter;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fef9c3;strokeColor=#ca8a04;" vertex="1" parent="1">
+          <mxGeometry x="180" y="745" width="300" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="M2" value="Reports have been exported successfully&lt;br&gt;Directory path: C:\Reports_Export" style="shape=parallelogram;perimeter=parallelogramPerimeter;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fef9c3;strokeColor=#ca8a04;" vertex="1" parent="1">
+          <mxGeometry x="560" y="745" width="300" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="E1" value="Кінець" style="rounded=1;arcSize=50;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ede9fe;strokeColor=#7c3aed;" vertex="1" parent="1">
+          <mxGeometry x="280" y="860" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="E2" value="Кінець" style="rounded=1;arcSize=50;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ede9fe;strokeColor=#7c3aed;" vertex="1" parent="1">
+          <mxGeometry x="660" y="860" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="S" target="A1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="A1" target="D1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="Ні" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="D1" target="M0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="M0" target="E0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="Так" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="D1" target="B1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="B1" target="B2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="B2" target="D2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="Так" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="D2" target="M1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="Ні" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="D2" target="M2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="M1" target="E1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="M2" target="E2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
